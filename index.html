@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#eeefed" />
+    <title>Aetheria AI — An extra hand for your work</title>
+    <meta
+      name="description"
+      content="Research, build software, edit video and run tasks on your computer with Aetheria AI. Available on web, desktop and mobile."
+    />
+    <link rel="icon" href="mark.svg" />
+    <link rel="preload" href="inter.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="mesh.js"></script>
+    <script defer src="hand.js"></script>
+    <script defer src="glass.js"></script>
+  </head>
+  <body id="top">
+    <svg width="0" height="0" style="position: absolute" aria-hidden="true">
+      <symbol id="down" viewBox="0 0 24 24"><path d="M12 2v18M4 12l8 8 8-8" /></symbol>
+    </svg>
+    <div id="glass" aria-hidden="true"></div>
+    <div class="ink">
+      <section class="cover" aria-labelledby="headline">
+        <header>
+          <a class="brand" href="#top"><img src="mark.svg" alt="" />Aetheria AI</a>
+          <nav><a href="#workspaces">Workspaces</a><a href="#devices">Platforms</a></nav>
+          <a class="outline" href="#devices"
+            >Explore <svg><use href="#down" /></svg
+          ></a>
+        </header>
+        <div class="hero">
+          <div class="label"><i></i> Agentic AI workspace</div>
+          <h1 id="headline">An extra hand<br />for your work.</h1>
+          <p>
+            Aetheria AI researches the web, writes code, edits video and operates your computer with your
+            permission.
+          </p>
+          <div class="actions">
+            <a class="primary" href="#workspaces"
+              >See capabilities <svg><use href="#down" /></svg
+            ></a>
+            <button id="danger">
+              <svg viewBox="0 0 24 24">
+                <path
+                  d="M10.4 4a1.85 1.85 0 0 1 3.2 0l8.3 14.4a1.8 1.8 0 0 1-1.6 2.6H3.7a1.8 1.8 0 0 1-1.6-2.6Z M12 8.5v5.2m0 2.3v1.5"
+                /></svg
+              ><span>Don't press</span>
+            </button>
+          </div>
+        </div>
+        <div class="base">
+          <a class="label" href="#workspaces"
+            ><svg><use href="#down" /></svg><span id="hint">Drag or scroll to explore</span></a
+          >
+          <button id="toggle" class="label" role="switch" aria-checked="true">
+            Hand effect <b></b>
+          </button>
+        </div>
+      </section>
+      <main>
+        <section id="workspaces">
+          <div class="intro">
+            <div class="label">01 &nbsp; / &nbsp; Workspaces</div>
+            <h2>What can you<br />hand over?</h2>
+          </div>
+          <div class="rows">
+            <article>
+              <h3>Research</h3>
+              <p>
+                Bring a PDF into chat and ask Aetheria to check its claims against current sources. Open
+                the links and review the evidence yourself.
+              </p>
+            </article>
+            <article>
+              <h3>Code</h3>
+              <p>
+                Connect a GitHub repository, choose a branch and ask for a change. Review the edits in
+                Coder Workspace and save a checkpoint to return to later.
+              </p>
+            </article>
+            <article>
+              <h3>Computer use</h3>
+              <p>
+                Approve access to your desktop so Aetheria can read the screen, use the mouse and
+                keyboard, and move files between apps.
+              </p>
+            </article>
+            <article>
+              <h3>Video editing</h3>
+              <p>
+                Drop clips into Creation Workspace for a rough cut. Mark a frame for revision, then
+                export the video, captions or editable timeline.
+              </p>
+            </article>
+            <article>
+              <h3>Scheduled tasks</h3>
+              <p>
+                Turn a recurring request into a task. Ask for a weekly research brief and choose when it
+                should run.
+              </p>
+            </article>
+          </div>
+        </section>
+        <section id="devices">
+          <div class="intro">
+            <div class="label">02 &nbsp; / &nbsp; Platforms</div>
+            <h2>Where you work.</h2>
+          </div>
+          <div class="platforms">
+            <div>
+              <h3>Web</h3>
+              <p>
+                Start in your browser. Turn notes and files into an editable PowerPoint presentation.
+              </p>
+            </div>
+            <div>
+              <h3>Desktop</h3>
+              <p>On Windows, press Ctrl + Shift + Space to bring up Quick Prompt from another app.</p>
+            </div>
+            <div>
+              <h3>Mobile</h3>
+              <p>
+                Share a photo or dictate a request on the go. On Android, set Aetheria as your system
+                assistant.
+              </p>
+            </div>
+          </div>
+        </section>
+      </main>
+      <footer>
+        <a class="brand" href="#top"><img src="mark.svg" alt="" />Aetheria AI</a
+        ><a href="#workspaces">Workspaces</a><a href="#devices">Platforms</a
+        ><a href="#top">Back to top ↑</a>
+      </footer>
+    </div>
+    <div role="status" class="sr"></div>
+  </body>
+</html>
